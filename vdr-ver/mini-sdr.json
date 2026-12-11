@@ -1,0 +1,166 @@
+{
+  "metadata": {
+    "schemaVersion": "0.2.0",
+    "rulesVersion": "2026.11.02.01",
+    "providerName": "RingMD USA Inc.",
+    "offeringName": "RingMD Telemedicine",
+    "framework": "Rev5",
+    "class": "C",
+    "asOfDate": "2026-12-10",
+    "fedrampId": "FR2209555576"
+  },
+  "responses": {
+    "VDR-CSO-DET": {
+      "status": "Fully Implemented",
+      "explanation": "RingMD detects vulnerabilities under its Vulnerability Detection and Response Procedure (SSP Appendix S). Detection combines authenticated agent-based scanning of hosts, web application, API and database scanning, container image scanning in the registry, static analysis and dependency auditing in the build pipeline, vendor and CISA advisories including the KEV catalog, a public vulnerability reporting mailbox, security event monitoring, and an annual independent penetration test and scan. Scheduled continuous monitoring reviews, each closed with a dated and approved record, verify that controls and procedures operate as documented."
+    },
+    "VDR-CSO-RES": {
+      "status": "Fully Implemented",
+      "explanation": "Every detected vulnerability is recorded by DevSecOps with a tracking identifier and the time and source of detection, evaluated under the Vulnerability Evaluation and Reporting Procedure (SSP Appendix T), and assigned to an owner. Mitigations and fixes go through change management (tested in staging, approved by DevSecOps, deployed by the release pipeline with rollback available) and are verified by a follow-up scan. Security monitoring is reviewed for signs of exploitation, and activity is reported to the necessary parties at least monthly."
+    },
+    "VDR-CSO-FAV": {
+      "status": "Fully Implemented",
+      "explanation": "SSP Appendix S defines a failure of the detection and response process itself, such as a missed scan window, stale scanner signatures, an unmonitored asset or a broken remediation pipeline, as a vulnerability. These failures receive a tracking identifier, are evaluated and driven to closure through the same procedure, and appear in the activity reports."
+    },
+    "VDR-CSO-DFR": {
+      "status": "Fully Implemented",
+      "explanation": "The architecture reduces exposure by default: inbound internet traffic reaches only the load balancer on HTTPS, security groups deny by default, workloads sit in isolated subnets, and administrators reach hosts only through a brokered session service with single sign-on and multi-factor authentication, so no inbound administrative port exists. Infrastructure and configuration are held as code against hardened benchmark baselines, which keeps the inventory current and makes detection and remediation repeatable."
+    },
+    "VDR-CSO-ADT": {
+      "status": "Fully Implemented",
+      "explanation": "Detection is automated wherever a tool exists: scanner agents report on a schedule, container images are scanned in the registry, static analysis and dependency alerts run on every pull request, and file integrity, malware and security event monitoring raise alerts to DevSecOps automatically. A daily automated job opens the continuous monitoring review checklists that are due and assigns their owners."
+    },
+    "VDR-CSO-DAC": {
+      "status": "Fully Implemented",
+      "explanation": "Every code change runs static analysis and dependency auditing in the build pipeline before merge, and container images are scanned in the registry before deployment. Significant changes carry staging vulnerability scan results in the change package, and new hosts are picked up by the scanning agent when they are provisioned."
+    },
+    "VDR-CSO-MSP": {
+      "status": "Fully Implemented",
+      "explanation": "Scanning uses an installed host agent and scanner authorization restricted to privileged security staff. No inbound administrative port, firewall rule or account is opened or relaxed to make a resource scannable; the boundary rules that apply to production also apply during scanning and assessment."
+    },
+    "VDR-CSO-AKE": {
+      "status": "Fully Implemented",
+      "explanation": "New container images are scanned in the registry before deployment and new hosts are built from the hardened baseline and covered by the scanning agent. A Known Exploited Vulnerability found before activation is remediated before the resource is deployed."
+    },
+    "VDR-CSO-SIR": {
+      "status": "Fully Implemented",
+      "explanation": "RingMD uses sampling where resources are effectively identical: containers are assessed as the image they run, in the registry, and not container by container. Hosts are not sampled; each one carries the scanning agent, and monthly verification compares the scanned-host list with the inventory for full coverage (SSP Appendix S, Detection Cadence)."
+    },
+    "VDR-TFR-NMV": {
+      "status": "Fully Implemented",
+      "explanation": "Non-machine information resources (policies, procedures, plans, access approvals, supplier reviews and security documentation) are verified and validated at least once every 3 months under SSP Appendix S. The continuous monitoring review schedule opens a quarterly review with an owner and checklist, and the approved pull request is the dated record."
+    },
+    "VDR-TFR-PDD": {
+      "status": "Fully Implemented",
+      "explanation": "Resources likely to drift (hosts, running workloads, cloud configuration and access settings) receive vulnerability detection at least once every 14 days, as set in SSP Appendix S, through the host scanning agents, registry scanning, integrity monitoring and configuration checks."
+    },
+    "VDR-TFR-PCD": {
+      "status": "Fully Implemented",
+      "explanation": "Resources not likely to drift are covered by the complete monthly detection cycle: host, web application, database and container scans, with the results reviewed and filed each month (SSP Appendix S)."
+    },
+    "VDR-TFR-PVR": {
+      "status": "Fully Implemented",
+      "explanation": "SSP Appendix S adopts the Class C timeframes for reducing Potential Agency Impact, measured from completed evaluation and selected by N-rating, internet reachability and likely exploitability. Each tracking ticket carries the resulting due date, and DevSecOps reviews open items against those dates in the monthly remediation review."
+    },
+    "VDR-TFR-RMN": {
+      "status": "Fully Implemented",
+      "explanation": "Vulnerabilities outside the timeframe matrix, including those rated N1, stay in the tracking register and are mitigated or remediated in routine maintenance and normal release windows. They are tracked to closure and reviewed again when circumstances change."
+    },
+    "VDR-TFR-KEV": {
+      "status": "Fully Implemented",
+      "explanation": "DevSecOps follows the CISA Known Exploited Vulnerabilities catalog. A catalogued vulnerability is remediated by its CISA due date under BOD 26-04, even when it has already been fully mitigated, and that date governs whenever it is earlier than the RingMD timeframe (SSP Appendix S)."
+    },
+    "VDR-TFR-PSD": {
+      "status": "Fully Implemented",
+      "explanation": "Representative samples of similar machine-based resources receive vulnerability detection at least once every 3 days, as set in SSP Appendix S: every host is scanned daily, and container images are assessed as representative of the containers running them."
+    },
+    "VDR-TFR-MVX": {
+      "status": "Not Applicable",
+      "explanation": "RingMD Telemedicine is a Rev5 Class C offering, so the 20x machine verification rule does not apply. Monthly machine verification and validation is described under VDR-TFR-MVF.",
+      "correctiveActionPlan": {
+        "capStatus": "Not Applicable",
+        "capStatusExplanation": "The offering follows the Rev5 machine verification rule VDR-TFR-MVF and not the 20x variant, so no corrective action is assigned here."
+      }
+    },
+    "VDR-TFR-MVF": {
+      "status": "Fully Implemented",
+      "explanation": "Machine-based resources are verified and validated every month. DevSecOps confirms that every production host reports to host protection and to security monitoring, compares the month's scanned-host list with the previous month and the inventory, reviews integrity monitoring events, and compares open ports and services with the documented list. Each monthly review is closed with a dated, approved record."
+    },
+    "VER-EVA-ELX": {
+      "status": "Fully Implemented",
+      "explanation": "DevSecOps evaluates each detected vulnerability, with the development team where needed, to decide whether it is likely exploitable in the context of the offering: the installed version, whether the affected function is enabled, the privileges required and the mitigations in place (SSP Appendix T)."
+    },
+    "VER-EVA-EIR": {
+      "status": "Fully Implemented",
+      "explanation": "Each evaluation records whether the vulnerability is internet-reachable. The test is whether a payload that originates on the internet can reach the vulnerable resource, including indirectly through the load balancer and application tier, and not only whether the resource has a public address (SSP Appendix T)."
+    },
+    "VER-EVA-EPA": {
+      "status": "Fully Implemented",
+      "explanation": "Each evaluation estimates the effect of exploitation on agency customers and assigns a Potential Agency Impact rating from N1 to N5 using the FedRAMP definitions. The rating, with reachability and exploitability, sets the response timeframe and is revised as mitigations are completed (SSP Appendix T)."
+    },
+    "VER-EVA-AIA": {
+      "status": "Fully Implemented",
+      "explanation": "Evaluations assume that exploitation can be automated. That assumption is changed only when RingMD holds documented evidence that it cannot (SSP Appendix T)."
+    },
+    "VER-EVA-GRV": {
+      "status": "Fully Implemented",
+      "explanation": "Detected instances are grouped where one response covers them, for example by container image, host role or shared library, and the group carries one tracking record, one evaluation and one set of timeframes (SSP Appendix T)."
+    },
+    "VER-EVA-EFP": {
+      "status": "Fully Implemented",
+      "explanation": "DevSecOps validates suspected false positives with the development team and records the evidence, such as the observed version and configuration, in the tracking record. A finding is closed as a false positive only when the vulnerable condition does not exist."
+    },
+    "VER-EVA-EFA": {
+      "status": "Fully Implemented",
+      "explanation": "Evaluations consider the eight FedRAMP factors: criticality, reachability, exploitability, detectability, prevalence, privilege, proximate vulnerabilities and known threats (SSP Appendix T)."
+    },
+    "VER-RPT-PER": {
+      "status": "Fully Implemented",
+      "explanation": "RingMD reports vulnerability detection and response activity, including verification and validation, to its authorizing official and the other necessary parties at least monthly. Each report summarizes all activity since the previous one and is filed in the package repository as certification data, with a machine-readable JSON copy (SSP Appendix T)."
+    },
+    "VER-RPT-VDT": {
+      "status": "Fully Implemented",
+      "explanation": "For each vulnerability that is not accepted, the report gives the tracking identifier, time and source of detection, time of completed evaluation, internet reachability, likely exploitability, past and current N-rating, each completed reduction, the next planned reduction, overdue status with explanation, supplementary risk information and final disposition (SSP Appendix T)."
+    },
+    "VER-RPT-AVI": {
+      "status": "Fully Implemented",
+      "explanation": "Accepted vulnerabilities are reported in a separate section with the tracking identifier, time and source of detection, time of completed evaluation, internet reachability, likely exploitability, current N-rating, the reason for acceptance and supplementary information for agencies (SSP Appendix T)."
+    },
+    "VER-RPT-NID": {
+      "status": "Fully Implemented",
+      "explanation": "Reports give the necessary parties enough to make risk decisions and leave out exploit instructions, host names, addresses and sensitive configuration detail. Tracking tickets are also written without sensitive security data, and each report is reviewed for sensitive detail before it is released to the package repository (SSP Appendix T)."
+    },
+    "VER-RPT-HLO": {
+      "status": "Fully Implemented",
+      "explanation": "Each monthly report opens with an overview of all detection and response activity in the period: scanning, advisory and KEV review, public vulnerability reports received, assessment and penetration test activity, and verification and validation results (SSP Appendix T)."
+    },
+    "VER-RPT-RPD": {
+      "status": "Fully Implemented",
+      "explanation": "RingMD may disclose a vulnerability publicly or to other parties when the VP of Engineering determines that doing so is not likely to lead to exploitation (SSP Appendix T)."
+    },
+    "VER-TFR-MHR": {
+      "status": "Fully Implemented",
+      "explanation": "DevSecOps produces the human-readable activity report in a fixed layout every month and delivers it to the authorizing official and the other necessary parties with the monthly continuous monitoring submission (SSP Appendix T)."
+    },
+    "VER-TFR-MAV": {
+      "status": "Fully Implemented",
+      "explanation": "A vulnerability that is not, or will not be, fully mitigated or remediated within 192 days of evaluation is categorized as an accepted vulnerability, approved by the VP of Engineering, and reported with the accepted vulnerability information (SSP Appendix T)."
+    },
+    "VER-TFR-MRH": {
+      "status": "Fully Implemented",
+      "explanation": "Recent historical activity is produced as JSON in the FedRAMP historical activity format, refreshed at least every 14 days, and placed in the package repository for retrieval by the necessary parties (SSP Appendix T)."
+    },
+    "VER-TFR-EVU": {
+      "status": "Fully Implemented",
+      "explanation": "Each detected vulnerability is evaluated within 5 days of detection. The tracking record holds the detection and evaluation times so the interval can be checked (SSP Appendix T)."
+    },
+    "VER-TFR-IRI": {
+      "status": "Fully Implemented",
+      "explanation": "An internet-reachable, likely exploitable vulnerability rated above N3 is treated as a FedRAMP reportable incident and handled under the Incident Response Plan until it is partially mitigated to N3 or below (SSP Appendix S and SSP Appendix T)."
+    },
+    "VER-TFR-NRI": {
+      "status": "Fully Implemented",
+      "explanation": "RingMD uses this optional treatment. A likely exploitable vulnerability that is not internet-reachable and is rated N5 is treated as a FedRAMP reportable incident and handled under the Incident Response Plan until it is partially mitigated to N4 or below (SSP Appendix T)."
+    }
+  }
+}

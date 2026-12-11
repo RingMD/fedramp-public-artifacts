@@ -1,0 +1,614 @@
+{
+  "certificationPackageOverviewUri": "https://github.com/RingMD/fedramp-public-artifacts",
+  "generatedAt": "2026-12-01T12:00:00Z",
+  "activeVulnerabilities": [
+    {
+      "providerTrackingId": "RMD-EX-0006",
+      "detection": {
+        "detectedAt": "2026-11-03T07:20:00Z",
+        "detectionSource": "Authenticated host scan"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Privilege escalation in a container runtime component on the application host group (grouped).",
+      "potentialAgencyImpact": "Could disrupt sessions for one agency until mitigated.",
+      "evaluationCompletedAt": "2026-11-04T10:20:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": true,
+      "currentRating": 2,
+      "projectedNextReduction": {
+        "estimatedAt": "2026-12-10T00:00:00Z",
+        "targetRating": 0
+      },
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N3 at evaluation. Status: partially mitigated. Workload permissions were restricted; the patched runtime is in staging.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-09T18:00:00Z",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "providerTrackingId": "RMD-EX-0007",
+      "detection": {
+        "detectedAt": "2026-11-05T11:45:00Z",
+        "detectionSource": "Static analysis in the build pipeline"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Deserialization weakness in an internal queue consumer.",
+      "potentialAgencyImpact": "Could disrupt sessions for one agency until mitigated.",
+      "evaluationCompletedAt": "2026-11-07T14:45:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": true,
+      "currentRating": 2,
+      "projectedNextReduction": {
+        "estimatedAt": "2026-12-15T00:00:00Z",
+        "targetRating": 0
+      },
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N3 at evaluation. Status: partially mitigated. Input validation was added at the producer; the library upgrade is scheduled.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-12T15:30:00Z",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "providerTrackingId": "RMD-EX-0008",
+      "detection": {
+        "detectedAt": "2026-11-10T09:00:00Z",
+        "detectionSource": "Monthly machine verification and validation"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Over-broad role permission on an internal automation identity.",
+      "potentialAgencyImpact": "Could expose or interrupt service for one agency, or disrupt more than one.",
+      "evaluationCompletedAt": "2026-11-11T12:00:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": true,
+      "currentRating": 3,
+      "projectedNextReduction": {
+        "estimatedAt": "2026-12-05T00:00:00Z",
+        "targetRating": 1
+      },
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N4 at evaluation. Status: partially mitigated. The unused permissions were removed; the role is being split.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-13T12:00:00Z",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "providerTrackingId": "RMD-EX-0009",
+      "detection": {
+        "detectedAt": "2026-11-24T06:15:00Z",
+        "detectionSource": "Web application scan"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Request-handling flaw in a web framework component behind the load balancer.",
+      "potentialAgencyImpact": "Could disrupt sessions for one agency until mitigated.",
+      "evaluationCompletedAt": "2026-11-25T09:15:00Z",
+      "isInternetReachable": true,
+      "isLikelyExploitable": true,
+      "currentRating": 3,
+      "projectedNextReduction": {
+        "estimatedAt": "2026-12-08T00:00:00Z",
+        "targetRating": 2
+      },
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Status: evaluated, mitigation in progress. A filtering rule is being tested in staging."
+    },
+    {
+      "providerTrackingId": "RMD-EX-0010",
+      "detection": {
+        "detectedAt": "2026-11-26T13:40:00Z",
+        "detectionSource": "Public vulnerability report mailbox"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Injection weakness in a search parameter of an administrative report.",
+      "potentialAgencyImpact": "Could disrupt sessions for one agency until mitigated.",
+      "evaluationCompletedAt": "2026-11-28T16:40:00Z",
+      "isInternetReachable": true,
+      "isLikelyExploitable": true,
+      "currentRating": 3,
+      "projectedNextReduction": {
+        "estimatedAt": "2026-12-09T00:00:00Z",
+        "targetRating": 1
+      },
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Status: evaluated, mitigation in progress. The report is limited to authenticated administrators."
+    },
+    {
+      "providerTrackingId": "RMD-EX-0011",
+      "detection": {
+        "detectedAt": "2026-11-04T08:00:00Z",
+        "detectionSource": "CISA KEV catalog review"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Kernel flaw on the database host group (grouped). Known Exploited Vulnerability (fictional catalog entry, due 2026-12-18).",
+      "potentialAgencyImpact": "Narrow effect on agency users of one feature; no federal customer data exposed.",
+      "evaluationCompletedAt": "2026-11-05T11:00:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 2,
+      "projectedNextReduction": {
+        "estimatedAt": "2026-12-12T00:00:00Z",
+        "targetRating": 0
+      },
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N3 at evaluation. Status: partially mitigated. The affected module is unloaded; the kernel update is scheduled before the catalog due date.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-08T20:00:00Z",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "providerTrackingId": "RMD-EX-0012",
+      "detection": {
+        "detectedAt": "2026-11-12T10:30:00Z",
+        "detectionSource": "Container image scan in the registry"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Flaw in a compression library in a base container image. Known Exploited Vulnerability (fictional catalog entry, due 2026-12-20).",
+      "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+      "evaluationCompletedAt": "2026-11-13T13:30:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 1,
+      "projectedNextReduction": {
+        "estimatedAt": "2026-12-11T00:00:00Z",
+        "targetRating": 0
+      },
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Status: partially mitigated. The affected code path is not called; images are being rebuilt on the updated base.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-15T09:00:00Z",
+          "rating": 1
+        }
+      ]
+    },
+    {
+      "providerTrackingId": "RMD-EX-0013",
+      "detection": {
+        "detectedAt": "2026-11-06T05:50:00Z",
+        "detectionSource": "CISA KEV catalog review"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Remote flaw in a TLS-terminating component. Known Exploited Vulnerability (fictional catalog entry, due 2026-12-04).",
+      "potentialAgencyImpact": "Could expose or interrupt service for one agency, or disrupt more than one.",
+      "evaluationCompletedAt": "2026-11-06T08:50:00Z",
+      "isInternetReachable": true,
+      "isLikelyExploitable": true,
+      "currentRating": 2,
+      "projectedNextReduction": {
+        "estimatedAt": "2026-12-03T00:00:00Z",
+        "targetRating": 0
+      },
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N4 at evaluation. Status: partially mitigated. Handled as a reportable incident until reduced to N3 on 2026-11-07; reduced to N2 on 2026-11-18 by an edge filtering rule.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-07T16:00:00Z",
+          "rating": 3
+        },
+        {
+          "reducedAt": "2026-11-18T14:00:00Z",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "providerTrackingId": "RMD-EX-0014",
+      "detection": {
+        "detectedAt": "2026-11-13T12:10:00Z",
+        "detectionSource": "Vendor security advisory"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Authentication bypass in a third-party media component. Known Exploited Vulnerability (fictional catalog entry, due 2026-12-11).",
+      "potentialAgencyImpact": "Could expose or interrupt service for one agency, or disrupt more than one.",
+      "evaluationCompletedAt": "2026-11-13T15:10:00Z",
+      "isInternetReachable": true,
+      "isLikelyExploitable": true,
+      "currentRating": 2,
+      "projectedNextReduction": {
+        "estimatedAt": "2026-12-09T00:00:00Z",
+        "targetRating": 0
+      },
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N4 at evaluation. Status: partially mitigated. Handled as a reportable incident until reduced to N3 on 2026-11-15.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-15T10:00:00Z",
+          "rating": 3
+        },
+        {
+          "reducedAt": "2026-11-20T10:00:00Z",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "providerTrackingId": "RMD-EX-0015",
+      "detection": {
+        "detectedAt": "2026-11-17T15:25:00Z",
+        "detectionSource": "Dependency audit in the build pipeline"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. File upload handling flaw in an image conversion library. Known Exploited Vulnerability (fictional catalog entry, due 2026-12-15).",
+      "potentialAgencyImpact": "Could disrupt sessions for one agency until mitigated.",
+      "evaluationCompletedAt": "2026-11-18T18:25:00Z",
+      "isInternetReachable": true,
+      "isLikelyExploitable": true,
+      "currentRating": 2,
+      "projectedNextReduction": {
+        "estimatedAt": "2026-12-10T00:00:00Z",
+        "targetRating": 0
+      },
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N3 at evaluation. Status: partially mitigated. Uploads of the affected format are rejected at the edge.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-21T11:00:00Z",
+          "rating": 2
+        }
+      ]
+    },
+    {
+      "providerTrackingId": "RMD-EX-0016",
+      "detection": {
+        "detectedAt": "2026-11-02T09:00:00Z",
+        "detectionSource": "Monthly least-functionality review"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Unused network service enabled on a utility host.",
+      "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+      "evaluationCompletedAt": "2026-11-03T12:00:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 1,
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Service disabled and blocked by security group; removal from the image is scheduled.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-04T14:00:00Z",
+          "rating": 1
+        }
+      ],
+      "finalDisposition": "Fully Mitigated"
+    },
+    {
+      "providerTrackingId": "RMD-EX-0017",
+      "detection": {
+        "detectedAt": "2026-11-05T10:00:00Z",
+        "detectionSource": "Dependency audit in the build pipeline"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Outdated logging library in an internal service.",
+      "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+      "evaluationCompletedAt": "2026-11-07T13:00:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 1,
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Vulnerable feature disabled by configuration.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-10T14:00:00Z",
+          "rating": 1
+        }
+      ],
+      "finalDisposition": "Fully Mitigated"
+    },
+    {
+      "providerTrackingId": "RMD-EX-0018",
+      "detection": {
+        "detectedAt": "2026-11-09T08:00:00Z",
+        "detectionSource": "Monthly machine verification and validation"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Scanner signature update ran late for one scan window (process failure treated as a vulnerability).",
+      "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+      "evaluationCompletedAt": "2026-11-09T11:00:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 1,
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Scan re-run with current signatures; an alert on update age was added.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-10T08:00:00Z",
+          "rating": 1
+        }
+      ],
+      "finalDisposition": "Fully Mitigated"
+    },
+    {
+      "providerTrackingId": "RMD-EX-0019",
+      "detection": {
+        "detectedAt": "2026-11-16T03:30:00Z",
+        "detectionSource": "Integrity monitoring"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Configuration drift on one application host against the hardened baseline.",
+      "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+      "evaluationCompletedAt": "2026-11-17T06:30:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 1,
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Setting restored from code; the host is scheduled for replacement.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-17T12:00:00Z",
+          "rating": 1
+        }
+      ],
+      "finalDisposition": "Fully Mitigated"
+    },
+    {
+      "providerTrackingId": "RMD-EX-0020",
+      "detection": {
+        "detectedAt": "2026-11-18T09:00:00Z",
+        "detectionSource": "Quarterly non-machine verification and validation"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Stale statement in an access procedure that no longer matched the approval workflow.",
+      "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+      "evaluationCompletedAt": "2026-11-20T12:00:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 1,
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Interim instruction issued; the procedure revision is in review.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-24T09:00:00Z",
+          "rating": 1
+        }
+      ],
+      "finalDisposition": "Fully Mitigated"
+    },
+    {
+      "providerTrackingId": "RMD-EX-0021",
+      "detection": {
+        "detectedAt": "2026-11-01T07:00:00Z",
+        "detectionSource": "Authenticated host scan"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Operating system package update on the application host group (grouped).",
+      "potentialAgencyImpact": "Narrow effect on agency users of one feature; no federal customer data exposed.",
+      "evaluationCompletedAt": "2026-11-02T10:00:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 0,
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Patched through change management and verified by re-scan.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-06T22:00:00Z",
+          "rating": 0
+        }
+      ],
+      "finalDisposition": "Remediated"
+    },
+    {
+      "providerTrackingId": "RMD-EX-0022",
+      "detection": {
+        "detectedAt": "2026-11-03T13:00:00Z",
+        "detectionSource": "Dependency audit in the build pipeline"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Vulnerable transitive dependency in the web application.",
+      "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+      "evaluationCompletedAt": "2026-11-04T16:00:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 0,
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Dependency upgraded; verified in the build pipeline.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-05T17:00:00Z",
+          "rating": 0
+        }
+      ],
+      "finalDisposition": "Remediated"
+    },
+    {
+      "providerTrackingId": "RMD-EX-0023",
+      "detection": {
+        "detectedAt": "2026-11-08T07:30:00Z",
+        "detectionSource": "Database scan"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Database engine minor version behind the supported patch level.",
+      "potentialAgencyImpact": "Narrow effect on agency users of one feature; no federal customer data exposed.",
+      "evaluationCompletedAt": "2026-11-10T10:30:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 0,
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Upgraded in a maintenance window and verified by re-scan.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-19T02:00:00Z",
+          "rating": 0
+        }
+      ],
+      "finalDisposition": "Remediated"
+    },
+    {
+      "providerTrackingId": "RMD-EX-0024",
+      "detection": {
+        "detectedAt": "2026-11-11T10:00:00Z",
+        "detectionSource": "Container image scan in the registry"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Base image flaw in an internal worker image.",
+      "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+      "evaluationCompletedAt": "2026-11-12T13:00:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 0,
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Image rebuilt and redeployed; the old image was removed from the registry.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-14T16:00:00Z",
+          "rating": 0
+        }
+      ],
+      "finalDisposition": "Remediated"
+    },
+    {
+      "providerTrackingId": "RMD-EX-0025",
+      "detection": {
+        "detectedAt": "2026-11-14T09:00:00Z",
+        "detectionSource": "Annual independent assessment"
+      },
+      "vulnerabilityDescription": "FICTIONAL EXAMPLE. Missing security header on an internal administration page.",
+      "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+      "evaluationCompletedAt": "2026-11-17T12:00:00Z",
+      "isInternetReachable": false,
+      "isLikelyExploitable": false,
+      "currentRating": 0,
+      "overdueStatus": {
+        "isOverdue": false
+      },
+      "supplementaryRiskInformation": "Rated N2 at evaluation. Header added and verified by the web application scan.",
+      "painReductionEvents": [
+        {
+          "reducedAt": "2026-11-22T11:00:00Z",
+          "rating": 0
+        }
+      ],
+      "finalDisposition": "Remediated"
+    }
+  ],
+  "acceptedVulnerabilities": [
+    {
+      "vulnerabilityDetail": {
+        "providerTrackingId": "RMD-EX-0001",
+        "detection": {
+          "detectedAt": "2026-03-02T09:10:00Z",
+          "detectionSource": "Authenticated host scan"
+        },
+        "vulnerabilityDescription": "FICTIONAL EXAMPLE. Denial-of-service weakness in a parsing library bundled with an internal reporting worker.",
+        "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+        "evaluationCompletedAt": "2026-03-04T12:10:00Z",
+        "isInternetReachable": false,
+        "isLikelyExploitable": false,
+        "currentRating": 1,
+        "overdueStatus": {
+          "isOverdue": false
+        },
+        "supplementaryRiskInformation": "Status: accepted. Agencies need take no action. Will be remediated when the supplier publishes a fix."
+      },
+      "acceptanceRationale": "No fixed upstream release exists. Not reachable from the internet and the affected function is disabled; accepted by the VP of Engineering and re-evaluated every reporting period."
+    },
+    {
+      "vulnerabilityDetail": {
+        "providerTrackingId": "RMD-EX-0002",
+        "detection": {
+          "detectedAt": "2026-03-18T14:00:00Z",
+          "detectionSource": "Dependency audit in the build pipeline"
+        },
+        "vulnerabilityDescription": "FICTIONAL EXAMPLE. Outdated cryptographic helper in a dependency used only by an internal batch job.",
+        "potentialAgencyImpact": "Narrow effect on agency users of one feature; no federal customer data exposed.",
+        "evaluationCompletedAt": "2026-03-21T17:00:00Z",
+        "isInternetReachable": false,
+        "isLikelyExploitable": false,
+        "currentRating": 2,
+        "overdueStatus": {
+          "isOverdue": false
+        },
+        "supplementaryRiskInformation": "Status: accepted. The job processes no federal customer data in transit. Upgrade planned for 2027 Q2."
+      },
+      "acceptanceRationale": "The fix requires a major framework upgrade scheduled beyond 192 days from evaluation."
+    },
+    {
+      "vulnerabilityDetail": {
+        "providerTrackingId": "RMD-EX-0003",
+        "detection": {
+          "detectedAt": "2026-04-06T08:30:00Z",
+          "detectionSource": "Authenticated host scan"
+        },
+        "vulnerabilityDescription": "FICTIONAL EXAMPLE. Local information disclosure in an operating system utility on a legacy worker host group (4 hosts, grouped).",
+        "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+        "evaluationCompletedAt": "2026-04-07T11:30:00Z",
+        "isInternetReachable": false,
+        "isLikelyExploitable": false,
+        "currentRating": 1,
+        "overdueStatus": {
+          "isOverdue": false
+        },
+        "supplementaryRiskInformation": "Status: accepted. Requires local shell access, which is limited to brokered administrator sessions."
+      },
+      "acceptanceRationale": "Operating system vendor has marked the package as will-not-fix for this release; the host role is being retired."
+    },
+    {
+      "vulnerabilityDetail": {
+        "providerTrackingId": "RMD-EX-0004",
+        "detection": {
+          "detectedAt": "2026-04-20T10:00:00Z",
+          "detectionSource": "Monthly configuration review"
+        },
+        "vulnerabilityDescription": "FICTIONAL EXAMPLE. Weaker protocol option enabled on one internal service-to-service connection.",
+        "potentialAgencyImpact": "Narrow effect on agency users of one feature; no federal customer data exposed.",
+        "evaluationCompletedAt": "2026-04-24T13:00:00Z",
+        "isInternetReachable": false,
+        "isLikelyExploitable": false,
+        "currentRating": 2,
+        "overdueStatus": {
+          "isOverdue": false
+        },
+        "supplementaryRiskInformation": "Status: accepted. The connection stays inside the private network and is restricted by security group to two endpoints."
+      },
+      "acceptanceRationale": "Documented operational requirement: the supplier integration needs the older protocol option until the supplier completes its own upgrade."
+    },
+    {
+      "vulnerabilityDetail": {
+        "providerTrackingId": "RMD-EX-0005",
+        "detection": {
+          "detectedAt": "2026-04-28T16:00:00Z",
+          "detectionSource": "Quarterly non-machine verification and validation"
+        },
+        "vulnerabilityDescription": "FICTIONAL EXAMPLE. Quarterly review of one supplier attestation was recorded late (process failure treated as a vulnerability).",
+        "potentialAgencyImpact": "Minimal effect; no path to federal customer data.",
+        "evaluationCompletedAt": "2026-04-30T19:00:00Z",
+        "isInternetReachable": false,
+        "isLikelyExploitable": false,
+        "currentRating": 1,
+        "overdueStatus": {
+          "isOverdue": false
+        },
+        "supplementaryRiskInformation": "Status: accepted. A calendar-driven reminder is in place; automated tracking is planned."
+      },
+      "acceptanceRationale": "Process weakness that needs a tooling change planned for a later quarter."
+    }
+  ]
+}
